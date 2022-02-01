@@ -31,7 +31,7 @@ We are creating a shoe polishing machine that can be that can replace manual wor
  | 2 |  It should be automatic|
 
 ## Problem definition version 1.1 :-
-the machine should be
+the machine should be 
 
 
 ## 1.4 Identify constraints
