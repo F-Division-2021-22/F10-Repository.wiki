@@ -54,12 +54,18 @@ are polished
 ## DESIGN 3
 
 ![83ed4c56-0950-458b-ac54-ce2d37d15438](https://user-images.githubusercontent.com/97151902/152044399-d4aa15a9-0df1-4334-be60-ed7b1e30de8c.jpg)
+![d5614585-464e-44b9-b762-dd7282a54068](https://user-images.githubusercontent.com/97151902/152106565-054db21a-01fb-471e-ac5c-0f396618d6bd.jpg)
+
 
 **MECHANISM:**
 
-Senser : lfix a senser .it will detect the shoe when the shoe is in the machine and two grips one in the front and one in the back . Grips will hold the shoe in the machine tightly for polishing the shoe
- The scotch yoke is reciprocating motion mechanism, 
-converting the linear motion of slider into rotational motion, 
-or vice versa. The piston or other reciprocating part is directly 
-coupled to a sliding yoke with a slot that engages a pin on the 
-rotating part.
+This design is based on bevel gear mechanism, brushes are connected perpendicularly and their motion serves the shoe polishing process
+
+
+## DESIGN 4
+
+![b66b3e51-24f6-48db-af13-bf32d69c7433](https://user-images.githubusercontent.com/97151902/152106716-e24cfe97-ae14-4c86-93af-32ffb0bf8060.jpg)
+**MECHANISM:**
+
+ ultrasonic sensor is used ,it will detect the shoe when the shoe is in the machine and two grips one in the front and one in the back . Grips will hold the shoe in the machine tightly for polishing the shoe
+ 
