@@ -56,3 +56,10 @@ are polished
 ![83ed4c56-0950-458b-ac54-ce2d37d15438](https://user-images.githubusercontent.com/97151902/152044399-d4aa15a9-0df1-4334-be60-ed7b1e30de8c.jpg)
 
 **MECHANISM:**
+
+Senser : lfix a senser .it will detect the shoe when the shoe is in the machine and two grips one in the front and one in the back . Grips will hold the shoe in the machine tightly for polishing the shoe
+ The scotch yoke is reciprocating motion mechanism, 
+converting the linear motion of slider into rotational motion, 
+or vice versa. The piston or other reciprocating part is directly 
+coupled to a sliding yoke with a slot that engages a pin on the 
+rotating part.
