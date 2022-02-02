@@ -6,7 +6,7 @@ Here design 3 is the combined design 0f concept design 3 and 4 .
  |:-----------------:|:--------:|:--------:|:--------:|:------:|:----------:|
  |Aesthetics|4|++|++|+|datum|
  |Cost|7|+|+|+|datum|
- |damage controll|5+|+|+|datum|
+ |damage control|5|+|+|+|datum|
 |ease of use|3|+|+|+|datum|
 |maintenance|6|-|-|-|datum|
 |space|5|-|-|-||
