@@ -1,5 +1,7 @@
 ## PUGH CHART
+Here design 3 is the combined design 0f concept 3and 4 . 
 [market model](https://www.amazon.in/Dolphy-Automatic-Shoe-Shining-Machine/dp/B0779Z9FYB)
+
  | Design Objectives |Weightage | design 1 | design 2 |design 3|market model|
  |:-----------------:|:--------:|:--------:|:--------:|:------:|:----------:|
  |Aesthetics|4|++|++|+|datum|
