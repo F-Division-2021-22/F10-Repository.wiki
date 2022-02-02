@@ -11,7 +11,7 @@ coupled to a sliding yoke with a slot that engages a pin on the
 rotating part.
 Simple gear motor rotate attached with brush rotates and 
 cleans the surface of the shoes. 
-To dispense the polish liquid on the shoe for shinny or mate 
+To dispense the polish liquid on the shoe for shinny or matte 
 finish. 
 Rack and Pinion mechanism to hold the shoes inside, so that
 while polishing the shoes be fix at a place and the polishing 
