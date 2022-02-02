@@ -21,7 +21,7 @@ gaps, wax polish, shine polish.
 
 ***
 
-##DESIGN 2
+## DESIGN 2
 
 ![ac60ffdb-1974-45c1-9802-bfcf30ba9e98](https://user-images.githubusercontent.com/97151902/152055833-ea856b31-a64d-4051-bffb-9905ced772e2.jpg)
 ![87ebd180-dd87-4ece-9c47-a90ab425fafe](https://user-images.githubusercontent.com/97151902/152055850-8df656b8-ff6e-4c34-8102-7f3767bf7a01.jpg)
