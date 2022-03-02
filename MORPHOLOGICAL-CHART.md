@@ -5,6 +5,7 @@
 | SUB FUNCTIONS |MEAN1| MEAN2| MEAN3 |
  |:------------:|:---:|:----:|:-----:|
  |Dry clean |rectangular brushes+ soft wipe brush| round brush + soft wipe brush||
- |wet clean |sponge + cleaning liquid |liquid dispensing sponge |spray + sponge|
+ 
  |polish | polish +soft brush |polish dispensing brush ||
-|finishing |wax +soft brush|||
+|
+
